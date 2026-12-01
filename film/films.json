@@ -424,6 +424,53 @@
       ],
       "checked": "2026-12-01",
       "added": "2026-11-16"
+    },
+    {
+      "id": "barry-lyndon",
+      "title": "Barry Lyndon",
+      "danishTitle": "",
+      "originalTitle": "",
+      "year": 1975,
+      "runtime": 188,
+      "genres": [
+        "Drama",
+        "Historie",
+        "Krig"
+      ],
+      "note": "Stanley Kubricks kostumedrama efter Thackerays roman om en irsk eventyrer, der kæmper sig op gennem 1700-tallets engelske overklasse.",
+      "poster": "https://images.justwatch.com/poster/244532802/s332/barry-lyndon.jpg",
+      "wiki": "Barry Lyndon",
+      "justwatch": "https://www.justwatch.com/dk/movie/barry-lyndon",
+      "stream": [],
+      "free": [],
+      "rent": [
+        {
+          "service": "Amazon Video",
+          "price": 39
+        },
+        {
+          "service": "Apple TV",
+          "price": 39
+        },
+        {
+          "service": "Blockbuster",
+          "price": 39
+        },
+        {
+          "service": "Rakuten TV",
+          "price": 39
+        },
+        {
+          "service": "SF Anytime",
+          "price": 49
+        },
+        {
+          "service": "Viaplay",
+          "price": 49
+        }
+      ],
+      "checked": "2026-12-01",
+      "added": "2026-12-01"
     }
   ]
 }
